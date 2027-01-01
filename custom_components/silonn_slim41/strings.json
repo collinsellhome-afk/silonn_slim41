@@ -1,0 +1,24 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect Silonn SLIM41 Ice Maker",
+        "description": "Enter your local Tuya connection details (no cloud account required after pairing).",
+        "data": {
+          "name": "Device Name",
+          "host": "IP Address",
+          "device_id": "Device ID",
+          "local_key": "Local Key",
+          "protocol_version": "Protocol Version"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect to the ice maker. Verify the IP address, Device ID, Local Key, and Protocol Version (3.5 for SLIM41).",
+      "unknown": "An unexpected error occurred while connecting."
+    },
+    "abort": {
+      "already_configured": "This Silonn SLIM41 device is already configured."
+    }
+  }
+}
