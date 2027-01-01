@@ -1,0 +1,13 @@
+{
+  "domain": "silonn_slim41",
+  "name": "Silonn SLIM41 Ice Maker",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/collinsellhome-afk/silonn-slim41-ha",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/collinsellhome-afk/silonn-slim41-ha/issues",
+  "requirements": [
+    "tinytuya>=1.16.0"
+  ],
+  "version": "1.0.0"
+}
