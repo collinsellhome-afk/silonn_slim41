@@ -66,9 +66,8 @@ BINARY_SENSOR_DESCRIPTIONS: tuple[SilonnBinarySensorDescription, ...] = (
     ),
     SilonnBinarySensorDescription(
         key="status_107",
-        name="Status Flag 107",
-        icon="mdi:flag-outline",
-        entity_category=EntityCategory.DIAGNOSTIC,
+        name="Ice Basket Full",
+        icon="mdi:basket-fill",
         data_key="status_107",
     ),
     SilonnBinarySensorDescription(
